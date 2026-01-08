@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #0b0b0b;
+  color: #f5f5f5;
+}
+
+.mission-section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px 20px;
+  background: #111;
+  border-radius: 12px;
+  border: 1px solid #d4af37;
+}
+
+.mission-section h1 {
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #ccc;
+  margin-bottom: 35px;
+}
+
+.mission-box,
+.vision-box,
+.products-box,
+.promise-box {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: #0f0f0f;
+  border-left: 5px solid #d4af37;
+  border-radius: 8px;
+}
+
+.mission-section h2 {
+  margin-bottom: 10px;
+  color: #d4af37;
+}
+
+.mission-section p {
+  color: #e0e0e0;
+  line-height: 1.7;
+}
+
+.products-box ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.products-box li {
+  padding: 8px 0;
+  border-bottom: 1px solid #333;
+  color: #f5f5f5;
+}
+
+.products-box li:last-child {
+  border-bottom: none;
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+  .mission-section {
+    margin: 20px;
+    padding: 20px 15px;
+  }
+}
+
+/* Base font size for all devices */
+body {
+    font-family: Arial, sans-serif; /* or whatever font you use */
+    font-size: 16px; /* base font for desktop */
+    line-height: 1.5;
+}
+
+/* Headings */
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+/* Paragraphs and normal text */
+p, li, span, a {
+    font-size: 1rem;
+}
+
+/* Mobile adjustments */
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 18px; /* increase base font on phone */
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.7rem;
+    }
+
+    p, li, span, a {
+        font-size: 1.1rem; /* makes normal text bigger on phone */
+    }
+}
+
+/* For phones */
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 18px; /* increase base font on phone */
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    p {
+        font-size: 1.1rem;
+    }
+}
